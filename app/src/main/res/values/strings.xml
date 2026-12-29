@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Paimom</string>
+    <string name="nav_anime">Anime</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_manga">Manga</string>
+    <string name="greeting_welcome">Welcome</string>
+    <string name="action_search">Search</string>
+    <string name="action_calendar">Release calendar</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_share">Share</string>
+    <string name="action_favourite">Favourite</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_close">Close</string>
+    <string name="action_add_to_list">Add to List</string>
+    <string name="disclaimer_title">Tracking Tool Only</string>
+    <string name="disclaimer_body">Paimom is an anime, manga, and novel tracking and management app powered by the official AniList API. It does not host or distribute streaming or reading content.</string>
+    <string name="developer_credit">Developed by RohanXD-016</string>
+    <string name="developer_repo_url">https://github.com/RohanXD-016/Paimom</string>
+</resources>
