@@ -33,7 +33,7 @@ A native **Android** anime, manga, and novel tracker built with **Kotlin** and *
 - `applicationId = "com.aistudio.dartotsu.pxkwzr"`
 - `compileSdk = 36`, `targetSdk = 36`, `minSdk = 24`
 - Uses `android.disallowKotlinSourceSets=false` in `gradle.properties` for KSP 2.2.10 compatibility with AGP 9.1.1 built-in Kotlin.
-- Debug keystore (`debug.keystore`) is preserved at the project root.
+- GitHub Actions creates a temporary debug keystore, builds a debug APK on pushes and pull requests targeting `main` (or manual runs), and uploads it as the `apksDantotsu-main` artifact. Downloading the artifact produces `apksDantotsu-main.zip`.
 
 ## Omitted / Not Supported
 
